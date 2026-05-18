@@ -125,6 +125,8 @@ Set:
 VITE_API_URL=https://your-backend-service.onrender.com/api
 ```
 
+This value must be added before building the frontend on Render. If it is missing, the deployed frontend will try to call localhost and login/signup will fail.
+
 ## GitHub
 
 Repository: https://github.com/akashh-create/ESE-prap
